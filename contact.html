@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content='خدمات كلاسيكية","خدمات للعناية في حيوانك الاليف","خدمات راقية لكلبك"
+    ,"أفضل فنادق للعناية في حيوانك' />
+    <title>اتصل بنا</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-top">
+            <button id="theme-toggle" aria-label="تبديل الوضع الليلي/النهاري">🌙</button>
+            <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false"
+                aria-controls="main-nav">🔼</button>
+        </div>
+        <nav class="bar-nav">
+            <ul id="main-nav" class="nav-list">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="blog.html">الحزم المقدمة</a></li>
+                <li><a href="contact.html" class="active">اتصل بنا</a></li>
+                <li><a href="services.html">المرافق المقدمة</a></li>
+                <li><button class="butbook" onclick="window.location.href='للحجز.html'">احجز الآن</button></li>
+            </ul>
+        </nav>
+        <div class="logo">Loving<br>Homes</div>
+    </header>
+    <main>
+        <button class="zoomin" onclick="zoomIn()">تكبير</button>
+        <button class="reset" onclick="reset()">الوضع الافتراضي</button>
+        <div class="call">
+            <form>
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" required><br>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required><br>
+                <label for="int">Phone number</label>
+                <input type="number" id="number" name="number" required><br>
+                <label for="message">Your Comment</label>
+                <textarea name="message" id="message" rows="4" required></textarea>
+                <button type="submit">submit</button>
+            </form>
+        </div>
+        <div class="inform">
+            <h2>Contact Information:</h2>
+            <p>✉️Email: lovinghomes2026@gmial.com</p>
+            <p>📞Phone number: 0702374839</p>
+            <p>🏢Location: Madaba, Jordan</p>
+            <br>
+            <br>
+            <br>
+            <div
+                style="max-width: 700px; margin: 40px auto; padding: 30px; background-color: #ffffff;
+            border-radius: 20px; box-shadow: 0 8px 20px rgba(0,0,0,0.2); font-family: 'Times New Roman', Times, serif; position: relative;">
+                <h2 style="text-align: center; color: #333; margin-bottom: 26px;">تقييمك يهمنا</h2>
+                <div id="rating-card" style="display: flex; flex-direction: column;align-items: center; gap: 20px;">
+                    <div id="stars-container" style="display: flex; gap: 10px; cursor: pointer;">
+                        <span data-value="1"
+                            style="font-size: 40px; color: #ccc; transition: all 0.2s ease;">&#9733</span>
+                        <span data-value="2"
+                            style="font-size: 40px; color: #ccc; transition: all 0.2s ease;">&#9733</span>
+                        <span data-value="3"
+                            style="font-size: 40px; color: #ccc; transition: all 0.2s ease;">&#9733</span>
+                        <span data-value="4"
+                            style="font-size: 40px; color: #ccc; transition: all 0.2s ease;">&#9733</span>
+                        <span data-value="5"
+                            style="font-size: 40px; color: #ccc; transition: all 0.2s ease;">&#9733</span>
+                    </div>
+                    <div
+                        style="width: 80%; max-width: 300px; padding: 0.9rem; border-radius: 10px;
+            background-color: #f0f0f0; text-align: center; box-shadow: inset 0 2px 4px rgba(0,0,0,0.1); font-size: 16px; font-weight: 600;">
+                        اختر تقيمك للموقع
+                    </div>
+                    <div style=" margin-bottom: 10px; font-size: 15px; color: #555;">
+                        عدد التقيمات:<span id="total-voters">0</span>
+                    </div>
+                    <button id="submit"
+                        style="margin-top: 18px; padding: 10px 28px ; font-size: 16px; border: none; border-radius: 10px;
+        background-color: #a3a535; color: #fff; cursor: pointer; transition: background-color 0.3s ease;">إرسال</button>
+                    <div id="confir" style="margin-top: 14px; font-size: 14px; color: #333;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo">Loving<br>eytention</div>
+
+            </div>
+            <div class="footer-col">
+                <ul class="footer-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="services.html">المرافق المقدمة</a></li>
+                    <li><a href="blog.html">الحزم المقدمة</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <ul class="contact-info">
+                    <li>Maddba,Jordan</li>
+                    <li>07786345676</li>
+                    <li>lovinghomes2026@gmail.com</li>
+                </ul>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="Twitter">TW</a>
+                    <a href="#" aria-label="Instagram">IN</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p> 2026 Loving homes .All right reserved.</p>
+        </div>
+        </div>
+    </footer>
+    <script src="assets/JS/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const toggleBtn = document.querySelector('.menu-toggle');
+            const navList = document.getElementById('main-nav');
+
+            if (toggleBtn && navList) {
+                toggleBtn.addEventListener('click', () => {
+                    navList.classList.toggle('show');
+                    if (navList.classList.contains('show')) {
+                        toggleBtn.setAttribute('aria-label', 'إغلاق القائمة');
+                        toggleBtn.textContent = '🔽';
+                    } else {
+                        toggleBtn.setAttribute('aria-label', 'فتح القائمة');
+                        toggleBtn.textContent = '🔼';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

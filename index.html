@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content='خدمات كلاسيكية","خدمات للعناية في حيوانك الاليف","خدمات راقية لكلبك"
+    ,"أفضل فنادق للعناية في حيوانك' />
+    <title>نبذة عنا</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-top">
+            <button id="theme-toggle" aria-label="تبديل الوضع الليلي/النهاري">🌙</button>
+            <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false"
+                aria-controls="main-nav">🔼</button>
+        </div>
+        <nav class="bar-nav">
+            <ul id="main-nav" class="nav-list">
+                <li><a href="index.html" class="active">الرئيسية</a></li>
+                <li><a href="blog.html">الحزم المقدمة</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+                <li><a href="services.html">المرافق المقدمة</a></li>
+            </ul>
+        </nav>
+        <div class="logo">Loving<br>Homes</div>
+    </header>
+
+    <main>
+        <button class="butbook" onclick="window.location.href='للحجز.html'">احجز الآن</button>
+        <button class="linbtn" onclick="window.location.href='تسجيل دخول.html'">تسجيل الدخول</button>
+        <button class="zoomin" onclick="zoomIn()">تكبير</button>
+        <button class="reset" onclick="reset()">الوضع الافتراضي</button>
+        <section class="main-section">
+            <div class="main-section-content">
+                <h1>اكتشف أفضل الخدمات التي نقدمها لحيوانك الأليف</h1>
+                <p>
+                    فندق Loving Homes من أفضل الفنادق للحيوانات، حيث يقدم أفضل الخدمات من
+                    <br> أجل راحة حيوانك الأليف، فهو يقدم حزم متنوعة.
+                </p>
+                <div class="cta-buttons">
+                    <a href="blog.html" class="btn btn-1">لمعرفة حول الحزم المقدمة</a>
+                    <a href="contact.html" class="btn btn-2">للتواصل معنا</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2 class="sectitle">لماذا فندق Loving Homes؟</h2>
+                <div class="features-content">
+                    <p>
+                        لأنه المكان الذي توضع به الكلاب بين أيدي أمينة، أيدي مليئة بالحب والحنان.
+                        نحن لا نوفر فقط مكانًا، بل نخلق جوًا دافئًا مليئًا بالاهتمام.
+                    </p>
+                    <p>
+                        نقدم عروضًا بشكل مستمر ونعتني بحيوانك، فلا تقلق وكن على اطلاع دائم على خدماتنا وشارك حبك للكلاب
+                        معنا.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d104602.46676090996!2d103.05659016192509!3d34.985995674059865!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x36564d08f3d8730d%3A0x3f964bceab57e0a!2zR2FubmFuIFRpYmV0YW4gQXV0b25vbW91cyBQcmVmZWN0dXJlLCDYutin2YbYs9mI2Iwg2KfZhNi12YrZhg!5e0!3m2!1sar!2sjo!4v1773079897745!5m2!1sar!2sjo"
+            width="100%" height="450" style="
+        border:0;
+        border-radius:15px;
+        box-shadow:0 12px 30px rgba(0,0,0,0.25);
+        margin:30px auto;
+        display:block;
+    " allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-column">
+                <div class="footer-logo">Loving<br>Homes</div>
+            </div>
+            <div class="footer-column">
+                <ul class="footer-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="services.html">المرافق المقدمة</a></li>
+                    <li><a href="blog.html">الحزم المقدمة</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <ul class="contact-info">
+                    <li>مادبا، الأردن</li>
+                    <li>07786345676</li>
+                    <li>lovinghomes2026@gmail.com</li>
+                </ul>
+                <div class="social-icons">
+                    <a href="#" aria-label="فيسبوك">FB</a>
+                    <a href="#" aria-label="تويتر">TW</a>
+                    <a href="#" aria-label="انستغرام">IN</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>2026 Loving Homes. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+    <script src="assets/JS/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const toggleBtn = document.querySelector('.menu-toggle');
+            const navList = document.getElementById('main-nav');
+
+            if (toggleBtn && navList) {
+                toggleBtn.addEventListener('click', () => {
+                    navList.classList.toggle('show');
+                    if (navList.classList.contains('show')) {
+                        toggleBtn.setAttribute('aria-label', 'إغلاق القائمة');
+                        toggleBtn.textContent = '🔽';
+                    } else {
+                        toggleBtn.setAttribute('aria-label', 'فتح القائمة');
+                        toggleBtn.textContent = '🔼';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, inital-scale=1.0">
+ <link rel="stylesheet" href="assets/css/style.css">
+    <title>للحجز</title>
+   <button class="butbook" type="button" onclick="window.location.href='index.html'">الرئيسية</button>
+</head>
+<main>
+ <div class="call">
+   <form>
+<label for="name">Full name</label>
+<input type="text" id="name" name="name" required><br>
+<label for="int">Phone number</label>
+<input type="number" id="number" name="number" required><br>
+<label for="message">Your Comment</label>
+<textarea name="message" id="message" rows="4" required></textarea>
+<label for="data">Data</label>
+<input type="date" id="data" name="data"required><br>
+<label for="time">Time</label>
+<input type="time" id="time" name="time" required><br>
+<label for="services">Choose the type of package:</label>
+<select id="services" name="services" required>
+   <option value="services1">The Classica</option>
+   <option value="services2">The distinctive</option>
+   <option value="services3">The daily</option>
+   <option value="services4">additional</option>
+</select><br>
+<br>
+<br>
+<button type="submit">Book now</button>             
+</form>
+  </div>
+ </main>

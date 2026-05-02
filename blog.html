@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content='خدمات كلاسيكية","خدمات للعناية في حيوانك الاليف","خدمات راقية لكلبك"
+    ,"أفضل فنادق للعناية في حيوانك' />
+  <title>الحزم المقدمة</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    a {
+      color: #007BFF;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+
+    a:hover {
+      color: #0056b3;
+      text-decoration: underline;
+      transform: translateY(-2px);
+    }
+
+    .card-body a {
+      display: inline-block;
+      padding: 8px 12px;
+      background-color: #f0f8ff;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .card-body a:hover {
+      background-color: #e0f0ff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      transform: translateY(-1px);
+    }
+  </style>
+</head>
+
+<body>
+  <header class="main-header">
+    <div class="header-top">
+      <button id="theme-toggle" aria-label="تبديل الوضع الليلي/النهاري">🌙</button>
+      <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="main-nav">🔼</button>
+    </div>
+    <nav class="bar-nav">
+      <ul id="main-nav" class="nav-list">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="blog.html" class="active">الحزم المقدمة</a></li>
+        <li><a href="contact.html">اتصل بنا</a></li>
+        <li><a href="services.html">المرافق المقدمة</a></li>
+        <li><button class="butbook" onclick="window.location.href='للحجز.html'">احجز الآن</button></li>
+      </ul>
+    </nav>
+    <div class="logo">Loving<br>Homes</div>
+  </header>
+  <main>
+    <button class="zoomin" onclick="zoomIn()">تكبير</button>
+    <button class="reset" onclick="reset()">الوضع الافتراضي</button>
+    <section class="services-section">
+      <div class="container">
+        <div class="section-head">
+          <h2>ماذا نقدم من حزم؟</h2>
+        </div>
+        <div class="cards-container">
+          <div class="card">
+            <div class="card-img">
+              <img src="../my page/assets/images/5.jpg" alt="مميزة" />
+            </div>
+            <div class="card-body">
+              <h3>نقدم لكم</h3>
+              <p>المميزة حيث يوجد العديد من الحزم بها</p>
+              <a href="../my page/المميزة.html">انقر لتعرف عليها</a>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-img">
+              <img src="../my page/assets/images/11.jpg" alt="كلاسيكية" />
+            </div>
+            <div class="card-body">
+              <h3>نقدم لكم أيضًا</h3>
+              <p>الكلاسيكية حيث يوجد بها حزم</p>
+              <a href="../my page/كلاسيكي.html">انقر لتعرف عليها</a>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-img">
+              <img src="../my page/assets/images/12.jpg" alt="اليومية" />
+            </div>
+            <div class="card-body">
+              <h3>نقدم لكم أيضًا</h3>
+              <p>اليومية حيث يوجد بها </p>
+              <a href="../my page/اليومية.html">انقر لتعرف عليها</a>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-img">
+              <img src="../my page/assets/images/13.jpg" alt="الاضافية" />
+            </div>
+            <div class="card-body">
+              <h3>نقدم لكم أيضًا</h3>
+              <p>نقدم لكم ايضا حزم مخصصة لذا قم بالتواصل معنا</p>
+              <a href="../my page/contact.html">يرجى تعبئة النموذج كامل من اجل تواصل معك في اقرب وقت</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="main-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">Loving<br>eytention</div>
+
+      </div>
+      <div class="footer-col">
+        <ul class="footer-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="services.html">المرافق المقدمة</a></li>
+          <li><a href="blog.html">الحزم المقدمة</a></li>
+          <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <ul class="contact-info">
+          <li>Maddba,Jordan</li>
+          <li>07786345676</li>
+          <li>lovinghomes2026@gmail.com</li>
+        </ul>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Twitter">TW</a>
+          <a href="#" aria-label="Instagram">IN</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p> 2026 Loving homes .All right reserved.</p>
+    </div>
+    </div>
+  </footer>
+  <script src="assets/JS/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const toggleBtn = document.querySelector('.menu-toggle');
+      const navList = document.getElementById('main-nav');
+
+      if (toggleBtn && navList) {
+        toggleBtn.addEventListener('click', () => {
+          navList.classList.toggle('show');
+          if (navList.classList.contains('show')) {
+            toggleBtn.setAttribute('aria-label', 'إغلاق القائمة');
+            toggleBtn.textContent = '🔽';
+          } else {
+            toggleBtn.setAttribute('aria-label', 'فتح القائمة');
+            toggleBtn.textContent = '🔼';
+          }
+        });
+      }
+    });
+  </script>
+
+</body>
+
+</html>

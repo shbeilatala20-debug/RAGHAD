@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content='خدمات كلاسيكية","خدمات للعناية في حيوانك الاليف","خدمات راقية لكلبك"
+    ,"أفضل فنادق للعناية في حيوانك' />
+    <title>المميز</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .cards-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            justify-items: center;
+            margin-top: 30px;
+        }
+
+        @media (max-width:768px) {
+            .cards-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card {
+            width: 320px;
+            border-radius: 20px;
+            overflow: hidden;
+            background: white;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+
+        .card:hover {
+            transform: rotateY(15deg) rotateX(10deg) scale(1.05);
+        }
+
+        .card video {
+            width: 100%;
+            display: block;
+        }
+
+        .card-body {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .icon {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        h3 {
+            margin: 10px 0;
+        }
+
+        p {
+            color: #555;
+        }
+
+        a {
+            text-decoration: none;
+            color: #333;
+            font-size: 18px;
+            font-weight: 600;
+            padding: 8px 15px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        a:hover {
+            color: white;
+            background-color: #fc9494;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-top">
+            <button id="theme-toggle" aria-label="تبديل الوضع الليلي/النهاري">🌙</button>
+            <a href="blog.html">العودة للحزم</a>
+            <button class="butbook" onclick="window.location.href='للحجز.html'">احجز الآن</button>
+            <div class="logo">Loving<br>Homes</div>
+    </header>
+    <main>
+        <button class="zoomin" onclick="zoomIn()">تكبير</button>
+        <button class="reset" onclick="reset()">الوضع الافتراضي</button>
+        <section class="services-section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>ماذا نقدم في الحزمة المميزة</h2>
+                </div>
+                <div class="cards-container">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="../my page/assets/images/11.jpg" alt="المشي" />
+                        </div>
+                        <div class="card-body">
+                            <div class="icon">🐕</div>
+                            <div class="content">
+                                <h3>نقدم لكم</h3>
+                                <p>المشي اربع مرات باليوم وممارسة انشطة مختلفة</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="../my page/assets/images/17.webp" alt="للعب" />
+                        </div>
+                        <div class="card-body">
+                            <div class="icon">🌳</div>
+                            <h3>نقدم لكم أيضًا</h3>
+                            <p>يوجد لدينا مساحة عشب خاصة</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="../my page/assets/images/2.jpg" alt="يوجد لدينا تحديثات يومية" />
+                        </div>
+                        <div class="card-body">
+                            <div class="icon">⛱️</div>
+                            <h3>نقدم لكم أيضًا</h3>
+                            <p>تحديثات يومية</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="../my page/assets/images/15.webp" alt="جوائز" />
+                        </div>
+                        <div class="card-body">
+                            <div class="icon">⭐</div>
+                            <h3>نقدم لكم أيضًا</h3>
+                            <p>مكافأت (على النحوالمتفق عليى مع صاحب الحيوان)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="assets/JS/script.js"></script>
+</body>
+
+</html>
